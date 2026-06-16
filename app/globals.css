@@ -1,0 +1,61 @@
+@import "tailwindcss";
+
+@theme {
+  --color-teal-950: #0d2e2c;
+  --color-teal-900: #1a4a47;
+  --color-teal-800: #1f5752;
+  --color-teal-700: #256761;
+  --color-teal-600: #2d7a73;
+  --color-teal-100: #d4eeec;
+  --color-teal-50: #eaf6f5;
+  --color-green-brand: #2db76e;
+  --color-green-light: #4dcb84;
+  --color-coral-600: #e06830;
+  --color-coral-500: #f4844f;
+  --color-coral-400: #f79d72;
+  --color-coral-100: #fde8da;
+  --color-coral-50: #fef4ee;
+  --color-pink-brand: #f8aca8;
+  --color-pink-light: #fcd5d3;
+  --color-sky-brand: #7bbfcf;
+  --color-sky-light: #b0d9e5;
+  --color-cream: #f5f0e8;
+  --color-cream-dark: #ede7db;
+  --font-outfit: "Outfit", sans-serif;
+  --font-tamil: "Noto Sans Tamil", sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Outfit", sans-serif;
+  background-color: #f5f0e8;
+  color: #1a4a47;
+}
+
+.tamil {
+  font-family: "Noto Sans Tamil", sans-serif;
+}
+
+::-webkit-scrollbar {
+  width: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #f5f0e8;
+}
+::-webkit-scrollbar-thumb {
+  background: #2db76e;
+  border-radius: 3px;
+}
+
+a,
+button {
+  transition: all 0.2s ease;
+}
+
+.leaf-bg {
+  background-image: radial-gradient(circle at 20% 80%, rgba(45, 183, 110, 0.06) 0%, transparent 50%),
+    radial-gradient(circle at 80% 20%, rgba(244, 132, 79, 0.06) 0%, transparent 50%);
+}
