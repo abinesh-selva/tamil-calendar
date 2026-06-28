@@ -15,9 +15,11 @@ const MONTH_NAMES = [
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { year, month } = await params;
   const m = parseInt(month);
+  const y = parseInt(year);
   return {
     title: `${MONTH_NAMES[m - 1]} ${year} Tamil Calendar`,
     description: `Tamil calendar for ${MONTH_NAMES[m - 1]} ${year} with festivals, holidays and auspicious dates.`,
+    ...( (y < 2024 || y > 2028) && { robots: { index: false, follow: false } } ),
   };
 }
 

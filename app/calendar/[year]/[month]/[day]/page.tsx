@@ -14,9 +14,11 @@ interface Props {
 
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { year, month, day } = await params;
+  const y = parseInt(year);
   return {
     title: `${day}/${month}/${year} Tamil Panchangam`,
     description: `Tamil panchangam for ${day}/${month}/${year} — Nalla Neram, Raahu Kalam, Nakshatram, and more.`,
+    ...( (y < 2024 || y > 2028) && { robots: { index: false, follow: false } } ),
   };
 }
 

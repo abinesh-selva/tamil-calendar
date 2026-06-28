@@ -9,9 +9,11 @@ interface Props {
 
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { year } = await params;
+  const y = parseInt(year);
   return {
     title: `Tamil Festival Dates ${year}`,
     description: `Complete list of Tamil Hindu festivals, holidays and auspicious dates for ${year}.`,
+    ...( (y < 2024 || y > 2028) && { robots: { index: false, follow: false } } ),
   };
 }
 

@@ -4,7 +4,7 @@ import { NextResponse } from "next/server";
 // This lets html-to-image read cssRules without the cross-origin SecurityError.
 export async function GET() {
   const res = await fetch(
-    "https://fonts.googleapis.com/css2?family=Noto+Sans+Tamil:wght@300;400;500;600;700&display=swap",
+    "https://fonts.googleapis.com/css2?family=Anton&family=Tiro+Tamil:ital@0;1&family=Noto+Sans+Tamil:wght@300;400;500;600;700;800;900&display=swap",
     {
       headers: {
         // Mimic a modern browser so Google returns woff2 format

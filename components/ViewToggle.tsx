@@ -16,15 +16,15 @@ export default function ViewToggle({ modern, traditional }: Props) {
   async function handleDownload() {
     setDownloading(true);
     try {
+      await document.fonts.ready;
       const { toPng } = await import("html-to-image");
       const el = document.getElementById("trad-calendar-card");
       if (!el) return;
       const dataUrl = await toPng(el, {
-        pixelRatio: 2,
+        pixelRatio: 3,
         backgroundColor: "#ffffff",
         skipFonts: false,
-        // Ensure consistent rendering on all browsers
-        style: { fontFamily: "inherit" },
+        style: { transform: "scale(1)" },
       });
       const link = document.createElement("a");
       const today = new Date().toISOString().slice(0, 10);
